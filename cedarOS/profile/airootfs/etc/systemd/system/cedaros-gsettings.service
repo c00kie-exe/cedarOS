@@ -1,0 +1,12 @@
+[Unit]
+Description=Compile cedarOS GSettings overrides
+After=local-fs.target
+Before=display-manager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/glib-compile-schemas /usr/share/glib-2.0/schemas
+RemainAfterExit=yes
+
+[Install]
+WantedBy=graphical.target

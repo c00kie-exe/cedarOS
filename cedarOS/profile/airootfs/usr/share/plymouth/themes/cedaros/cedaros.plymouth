@@ -1,0 +1,9 @@
+[Plymouth Theme]
+Font=Adwaita Sans
+Name=cedarOS
+Description=cedarOS boot screen
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/cedaros
+ScriptFile=/usr/share/plymouth/themes/cedaros/cedaros.script
