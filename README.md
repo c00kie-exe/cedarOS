@@ -26,9 +26,17 @@ Please keep this in mind when testing cedarOS.
 
 ## 📦 Availability
 
-During the Developer Beta, only the source code is available. Users must build cedarOS themselves.
+Official cedarOS ISO images are published in the Releases section of this repository.
 
-An installable ISO is planned for the **Public Beta**.
+Open the Releases page.
+
+Choose the cedarOS version you want.
+
+Download the ISO image.
+
+Flash it to a USB drive and boot from it.
+
+⚠️ Developer Beta builds are intended for testing. Back up important data before installing.
 
 ## 🛠️ Building from Source
 
